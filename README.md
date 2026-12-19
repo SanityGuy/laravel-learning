@@ -2,6 +2,9 @@
 
 A task management application built while learning Laravel, PHP, Blade, and database-driven web development.
 
+# ADDITIONAL NOTE
+There is already a much better version of this project made by the same developer (SanityGuy) that uses the same framework with authentication, database, and profiles. You can visit the [GitHub page](https://github.com/SanityGuy/todolist) and the [Render website](https://souyan-todolist.onrender.com/)
+
 ## Tech Stack
 
 - PHP
